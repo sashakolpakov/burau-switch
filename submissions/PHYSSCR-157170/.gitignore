@@ -1,0 +1,11 @@
+# Local LaTeX build products; checked upload PDFs and source BBL are retained.
+source/*.aux
+source/*.bcf
+source/*.blg
+source/*.fdb_latexmk
+source/*.fls
+source/*.log
+source/*.out
+source/*.run.xml
+source/*.synctex.gz
+source/*.pdf

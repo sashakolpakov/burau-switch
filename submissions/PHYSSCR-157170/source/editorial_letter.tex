@@ -1,0 +1,57 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage{xr-hyper}
+\usepackage[hidelinks]{hyperref}
+\externaldocument[ms-]{main_burau_1}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.7em}
+\pagestyle{empty}
+
+\begin{document}
+\begin{flushright}
+November 17, 2026
+\end{flushright}
+
+\textbf{Re: PHYSSCR-157170}\par
+\emph{Burau representation, Squier's form, and non-Abelian anyons}
+
+Dear Editor,
+
+Thank you for forwarding the reports on JPCO-103018 in connection with
+PHYSSCR-157170. The earlier JPCO submission is not being pursued. I have
+considered both reports and enclose a point by point response together
+with a revised manuscript.
+
+The paper now centers on the constructive sequence from the reduced
+Burau matrices and Squier's invariant form to ordinary qubit unitaries,
+their non-Abelian braid action, and an exact scalar witness obtained
+from the trace of their group commutator. Theorem~\ref{ms-thm:non-abelian}
+proves the result algebraically. Section~\ref{ms-sec:implementation}
+then gives a realization through ordinary single qubit Euler rotations.
+The connection to single use discrimination of the two qubit channels
+is retained as a short corollary, and a controlled order circuit serves
+as an implementation example.
+
+This replaces the earlier sign changing gap comparison. The revision
+also corrects the definiteness intervals, distinguishes simultaneous
+unitarization from individual generator order, and addresses the
+referee's roots of unity example explicitly. The general dimensional
+Helstrom machinery and the extended interferometric analysis have been
+removed so that the main argument follows the matrix construction and
+its qubit realization directly.
+
+The conclusions concern the represented braid action and its ordinary
+qubit implementation. The manuscript does not infer physical anyonic
+quasiparticles or causal nonseparability from the scalar witness.
+
+I would be grateful if the revised submission could be assessed on this
+basis.
+
+Sincerely,
+
+Alexander Kolpakov
+
+\end{document}

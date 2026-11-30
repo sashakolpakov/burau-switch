@@ -1,0 +1,850 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{Kitaev2006}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=59949d44a3903dfabb88bff3220ff2e0}{%
+           family={Kitaev},
+           familyi={K\bibinitperiod},
+           given={Alexei},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{59949d44a3903dfabb88bff3220ff2e0}
+      \strng{fullhash}{59949d44a3903dfabb88bff3220ff2e0}
+      \strng{fullhashraw}{59949d44a3903dfabb88bff3220ff2e0}
+      \strng{bibnamehash}{59949d44a3903dfabb88bff3220ff2e0}
+      \strng{authorbibnamehash}{59949d44a3903dfabb88bff3220ff2e0}
+      \strng{authornamehash}{59949d44a3903dfabb88bff3220ff2e0}
+      \strng{authorfullhash}{59949d44a3903dfabb88bff3220ff2e0}
+      \strng{authorfullhashraw}{59949d44a3903dfabb88bff3220ff2e0}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Annals of Physics}
+      \field{title}{{Anyons in an exactly solved model and beyond}}
+      \field{volume}{321}
+      \field{year}{2006}
+      \field{pages}{2\bibrangedash 111}
+      \range{pages}{110}
+    \endentry
+    \entry{Nayak2008}{article}{}{}
+      \name{author}{5}{}{%
+        {{hash=72bffccd8bdf40e95e72f8a415348bfb}{%
+           family={Nayak},
+           familyi={N\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod}}}%
+        {{hash=1a8c01286461308fd8f97c0c421d4200}{%
+           family={Simon},
+           familyi={S\bibinitperiod},
+           given={S.\bibnamedelimi H.},
+           giveni={S\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+        {{hash=00f9abb816266fdc426fd8f6afd6ae72}{%
+           family={Stern},
+           familyi={S\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=dd9a9bc8de6e96647c8cea1bedf6fe2c}{%
+           family={Freedman},
+           familyi={F\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+        {{hash=5cc5b67dbc196913048e0f54e5e4cc81}{%
+           family={Das\bibnamedelima Sarma},
+           familyi={D\bibinitperiod\bibinitdelim S\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{d9723f4a22bda02a909c300339b83808}
+      \strng{fullhash}{a0d537a18f1ff2bcf9eaa3de9033658d}
+      \strng{fullhashraw}{a0d537a18f1ff2bcf9eaa3de9033658d}
+      \strng{bibnamehash}{a0d537a18f1ff2bcf9eaa3de9033658d}
+      \strng{authorbibnamehash}{a0d537a18f1ff2bcf9eaa3de9033658d}
+      \strng{authornamehash}{d9723f4a22bda02a909c300339b83808}
+      \strng{authorfullhash}{a0d537a18f1ff2bcf9eaa3de9033658d}
+      \strng{authorfullhashraw}{a0d537a18f1ff2bcf9eaa3de9033658d}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Reviews of Modern Physics}
+      \field{title}{{Non-Abelian anyons and topological quantum computation}}
+      \field{volume}{80}
+      \field{year}{2008}
+      \field{pages}{1083\bibrangedash 1159}
+      \range{pages}{77}
+    \endentry
+    \entry{Squier1984}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=5288e737732d2b7d7e5cc9d19f9cbf22}{%
+           family={Squier},
+           familyi={S\bibinitperiod},
+           given={Craig\bibnamedelima C.},
+           giveni={C\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+      }
+      \strng{namehash}{5288e737732d2b7d7e5cc9d19f9cbf22}
+      \strng{fullhash}{5288e737732d2b7d7e5cc9d19f9cbf22}
+      \strng{fullhashraw}{5288e737732d2b7d7e5cc9d19f9cbf22}
+      \strng{bibnamehash}{5288e737732d2b7d7e5cc9d19f9cbf22}
+      \strng{authorbibnamehash}{5288e737732d2b7d7e5cc9d19f9cbf22}
+      \strng{authornamehash}{5288e737732d2b7d7e5cc9d19f9cbf22}
+      \strng{authorfullhash}{5288e737732d2b7d7e5cc9d19f9cbf22}
+      \strng{authorfullhashraw}{5288e737732d2b7d7e5cc9d19f9cbf22}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the American Mathematical Society}
+      \field{title}{{The Burau representation is unitary}}
+      \field{volume}{90}
+      \field{year}{1984}
+      \field{pages}{199\bibrangedash 202}
+      \range{pages}{4}
+    \endentry
+    \entry{Salter2021}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=e6969f1ef4939795aebdab12df17f39c}{%
+           family={Salter},
+           familyi={S\bibinitperiod},
+           given={Nathan},
+           giveni={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{e6969f1ef4939795aebdab12df17f39c}
+      \strng{fullhash}{e6969f1ef4939795aebdab12df17f39c}
+      \strng{fullhashraw}{e6969f1ef4939795aebdab12df17f39c}
+      \strng{bibnamehash}{e6969f1ef4939795aebdab12df17f39c}
+      \strng{authorbibnamehash}{e6969f1ef4939795aebdab12df17f39c}
+      \strng{authornamehash}{e6969f1ef4939795aebdab12df17f39c}
+      \strng{authorfullhash}{e6969f1ef4939795aebdab12df17f39c}
+      \strng{authorfullhashraw}{e6969f1ef4939795aebdab12df17f39c}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Geometriae Dedicata}
+      \field{title}{{Linear-central filtrations and the image of the Burau representation}}
+      \field{volume}{211}
+      \field{year}{2021}
+      \field{pages}{145\bibrangedash 163}
+      \range{pages}{19}
+    \endentry
+    \entry{Barenco1995}{article}{}{}
+      \name{author}{9}{}{%
+        {{hash=e3e201649629042ff492419e0964751f}{%
+           family={Barenco},
+           familyi={B\bibinitperiod},
+           given={Adriano},
+           giveni={A\bibinitperiod}}}%
+        {{hash=9e07e222475916c813dd37c28db7c325}{%
+           family={Bennett},
+           familyi={B\bibinitperiod},
+           given={Charles\bibnamedelima H.},
+           giveni={C\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+        {{hash=bcc1d99f54046308388d253fdacfe211}{%
+           family={Cleve},
+           familyi={C\bibinitperiod},
+           given={Richard},
+           giveni={R\bibinitperiod}}}%
+        {{hash=eb086f2913454eb2d88cdec4631aeb3e}{%
+           family={DiVincenzo},
+           familyi={D\bibinitperiod},
+           given={David\bibnamedelima P.},
+           giveni={D\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+        {{hash=11dbdbe4f34b5ff267ac25a128c070f6}{%
+           family={Margolus},
+           familyi={M\bibinitperiod},
+           given={Norman},
+           giveni={N\bibinitperiod}}}%
+        {{hash=3ad573118bab03bfc277b1e4925528ab}{%
+           family={Shor},
+           familyi={S\bibinitperiod},
+           given={Peter},
+           giveni={P\bibinitperiod}}}%
+        {{hash=f5744732128174bb29d3982413773787}{%
+           family={Sleator},
+           familyi={S\bibinitperiod},
+           given={Tycho},
+           giveni={T\bibinitperiod}}}%
+        {{hash=5509489ab50cd678d68437275b870be5}{%
+           family={Smolin},
+           familyi={S\bibinitperiod},
+           given={John\bibnamedelima A.},
+           giveni={J\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=ebdf6a8a3edc28cc9c608fabbd805369}{%
+           family={Weinfurter},
+           familyi={W\bibinitperiod},
+           given={Harald},
+           giveni={H\bibinitperiod}}}%
+      }
+      \strng{namehash}{063222b8f933928fb89de94e22677c8b}
+      \strng{fullhash}{d88cbb1002350bf2344fb9ab8d1f03a2}
+      \strng{fullhashraw}{d88cbb1002350bf2344fb9ab8d1f03a2}
+      \strng{bibnamehash}{d88cbb1002350bf2344fb9ab8d1f03a2}
+      \strng{authorbibnamehash}{d88cbb1002350bf2344fb9ab8d1f03a2}
+      \strng{authornamehash}{063222b8f933928fb89de94e22677c8b}
+      \strng{authorfullhash}{d88cbb1002350bf2344fb9ab8d1f03a2}
+      \strng{authorfullhashraw}{d88cbb1002350bf2344fb9ab8d1f03a2}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Physical Review A}
+      \field{title}{{Elementary gates for quantum computation}}
+      \field{volume}{52}
+      \field{year}{1995}
+      \field{pages}{3457\bibrangedash 3467}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1103/PhysRevA.52.3457
+      \endverb
+      \verb{eprint}
+      \verb quant-ph/9503016
+      \endverb
+    \endentry
+    \entry{Zhang2023}{article}{}{}
+      \name{author}{7}{}{%
+        {{hash=602a29bc69d6755cee5ce57fb171886f}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Q.},
+           giveni={Q\bibinitperiod}}}%
+        {{hash=0d4a8cff3cc7aa7cf7a8e2b46e93005e}{%
+           family={Zhao},
+           familyi={Z\bibinitperiod},
+           given={L.},
+           giveni={L\bibinitperiod}}}%
+        {{hash=4b44bba1743c2ad874f7d960887af663}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={X.},
+           giveni={X\bibinitperiod}}}%
+        {{hash=76ea44714785be027d3b3255b26eeeff}{%
+           family={Feng},
+           familyi={F\bibinitperiod},
+           given={X.},
+           giveni={X\bibinitperiod}}}%
+        {{hash=94750d18bcde50a56727cb38dc909089}{%
+           family={Xiong},
+           familyi={X\bibinitperiod},
+           given={L.},
+           giveni={L\bibinitperiod}}}%
+        {{hash=6b1da9f8985789afeb993c58dfa1c05b}{%
+           family={Wu},
+           familyi={W\bibinitperiod},
+           given={W.},
+           giveni={W\bibinitperiod}}}%
+        {{hash=3e5f8c9db9d12cb84d49afe8c1168188}{%
+           family={Qiu},
+           familyi={Q\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{1cb7c81e62ac4dfa050f22807acaa57d}
+      \strng{fullhash}{cf038408f095c482002ea29974eb01db}
+      \strng{fullhashraw}{cf038408f095c482002ea29974eb01db}
+      \strng{bibnamehash}{cf038408f095c482002ea29974eb01db}
+      \strng{authorbibnamehash}{cf038408f095c482002ea29974eb01db}
+      \strng{authornamehash}{1cb7c81e62ac4dfa050f22807acaa57d}
+      \strng{authorfullhash}{cf038408f095c482002ea29974eb01db}
+      \strng{authorfullhashraw}{cf038408f095c482002ea29974eb01db}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Physical Review Research}
+      \field{title}{{Experimental Characterization of Three-Band Braid Relations in Non-Hermitian Acoustic Lattices}}
+      \field{volume}{5}
+      \field{year}{2023}
+      \field{pages}{L022050}
+      \range{pages}{1}
+    \endentry
+    \entry{Liu2024}{article}{}{}
+      \name{author}{7}{}{%
+        {{hash=33b4ceeaa068e0ff0791079d2b905b6d}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod}}}%
+        {{hash=b8fe8e7a6b09a3fa6070f30449d80886}{%
+           family={König},
+           familyi={K\bibinitperiod},
+           given={J.\bibnamedelimi L.\bibnamedelimi K.},
+           giveni={J\bibinitperiod\bibinitdelim L\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
+        {{hash=938454f964d6c5f1dff40a53975d6678}{%
+           family={Yang},
+           familyi={Y\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod}}}%
+        {{hash=204e60bbb73003da355149b2c6311c3c}{%
+           family={Xiao},
+           familyi={X\bibinitperiod},
+           given={L.},
+           giveni={L\bibinitperiod}}}%
+        {{hash=4d63499a4da5b1255e4520b327f6220b}{%
+           family={Yi},
+           familyi={Y\bibinitperiod},
+           given={W.},
+           giveni={W\bibinitperiod}}}%
+        {{hash=a78d3976a686801949509e2a4f887266}{%
+           family={Bergholtz},
+           familyi={B\bibinitperiod},
+           given={E.\bibnamedelimi J.},
+           giveni={E\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=7167aa247c250fd41f2ce14e5c2ce3c2}{%
+           family={Xue},
+           familyi={X\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{84ccd237c6af78730db98de8bfe909a8}
+      \strng{fullhash}{f76a1a5aefd878c46bdf33a8f826ceb7}
+      \strng{fullhashraw}{f76a1a5aefd878c46bdf33a8f826ceb7}
+      \strng{bibnamehash}{f76a1a5aefd878c46bdf33a8f826ceb7}
+      \strng{authorbibnamehash}{f76a1a5aefd878c46bdf33a8f826ceb7}
+      \strng{authornamehash}{84ccd237c6af78730db98de8bfe909a8}
+      \strng{authorfullhash}{f76a1a5aefd878c46bdf33a8f826ceb7}
+      \strng{authorfullhashraw}{f76a1a5aefd878c46bdf33a8f826ceb7}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Physical Review Letters}
+      \field{title}{{Observation of Braid-Protected Unpaired Exceptional Points}}
+      \field{volume}{136}
+      \field{year}{2026}
+      \field{pages}{056602}
+      \range{pages}{1}
+    \endentry
+    \entry{Kim2024}{article}{}{}
+      \name{author}{5}{}{%
+        {{hash=87b519a00b2eae1a40d639131cfc3c13}{%
+           family={Kim},
+           familyi={K\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod}}}%
+        {{hash=ef065b28c31984323fd6d3483d29aafd}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+        {{hash=828d7a484092d9b13828ad2577e5897a}{%
+           family={Piao},
+           familyi={P\bibinitperiod},
+           given={X.},
+           giveni={X\bibinitperiod}}}%
+        {{hash=531e635babba3281e5d3ac85fe59f011}{%
+           family={Park},
+           familyi={P\bibinitperiod},
+           given={N.},
+           giveni={N\bibinitperiod}}}%
+        {{hash=238d377a23890d8bd96508637b4a1664}{%
+           family={Yu},
+           familyi={Y\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{8abf4783ca4cf8230f51a971aea26dff}
+      \strng{fullhash}{209acdda7c0bf79ff9a90303d3f0d2c1}
+      \strng{fullhashraw}{209acdda7c0bf79ff9a90303d3f0d2c1}
+      \strng{bibnamehash}{209acdda7c0bf79ff9a90303d3f0d2c1}
+      \strng{authorbibnamehash}{209acdda7c0bf79ff9a90303d3f0d2c1}
+      \strng{authornamehash}{8abf4783ca4cf8230f51a971aea26dff}
+      \strng{authorfullhash}{209acdda7c0bf79ff9a90303d3f0d2c1}
+      \strng{authorfullhashraw}{209acdda7c0bf79ff9a90303d3f0d2c1}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Physical Review Letters}
+      \field{title}{{Programmable Lattices for Non-Abelian Topological Photonics and Braiding}}
+      \field{volume}{136}
+      \field{year}{2026}
+      \field{pages}{043804}
+      \range{pages}{1}
+    \endentry
+    \entry{Xu2024}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{3}{}{%
+        {{hash=46dbb256845809cb692fb9fa47e8b90b}{%
+           family={Xu},
+           familyi={X\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod}}}%
+        {{hash=bc38502aeab305f9271ba9f29bc91aa5}{%
+           family={Sun},
+           familyi={S\bibinitperiod},
+           given={Z.-Z.},
+           giveni={Z\bibinithyphendelim Z\bibinitperiod}}}%
+        {{hash=33b4ceeaa068e0ff0791079d2b905b6d}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod}}}%
+      }
+      \strng{namehash}{5bfcca0f824a194daf773dd5a29c0a09}
+      \strng{fullhash}{ffd9c6a3d4e92081bc5216730509fade}
+      \strng{fullhashraw}{ffd9c6a3d4e92081bc5216730509fade}
+      \strng{bibnamehash}{ffd9c6a3d4e92081bc5216730509fade}
+      \strng{authorbibnamehash}{ffd9c6a3d4e92081bc5216730509fade}
+      \strng{authornamehash}{5bfcca0f824a194daf773dd5a29c0a09}
+      \strng{authorfullhash}{ffd9c6a3d4e92081bc5216730509fade}
+      \strng{authorfullhashraw}{ffd9c6a3d4e92081bc5216730509fade}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature Physics}
+      \field{title}{{Non-Abelian braiding of Fibonacci anyons with a superconducting processor}}
+      \field{volume}{20}
+      \field{year}{2024}
+      \field{pages}{1469\bibrangedash 1475}
+      \range{pages}{7}
+    \endentry
+    \entry{github-burau-switch}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=7ab20aadf20b08c1d554ac2f8ef9ab69}{%
+           family={Kolpakov},
+           familyi={K\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{7ab20aadf20b08c1d554ac2f8ef9ab69}
+      \strng{fullhash}{7ab20aadf20b08c1d554ac2f8ef9ab69}
+      \strng{fullhashraw}{7ab20aadf20b08c1d554ac2f8ef9ab69}
+      \strng{bibnamehash}{7ab20aadf20b08c1d554ac2f8ef9ab69}
+      \strng{authorbibnamehash}{7ab20aadf20b08c1d554ac2f8ef9ab69}
+      \strng{authornamehash}{7ab20aadf20b08c1d554ac2f8ef9ab69}
+      \strng{authorfullhash}{7ab20aadf20b08c1d554ac2f8ef9ab69}
+      \strng{authorfullhashraw}{7ab20aadf20b08c1d554ac2f8ef9ab69}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://github.com/sashakolpakov/burau-switch}}
+      \field{title}{{Auxiliary code for ``Burau Representation, Squier's form, and non-Abelian anyons''}}
+      \field{year}{2025}
+    \endentry
+    \entry{Birman1974}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=2106506ca36ccd78368a360ca0fb052a}{%
+           family={Birman},
+           familyi={B\bibinitperiod},
+           given={Joan\bibnamedelima S.},
+           giveni={J\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Princeton University Press}%
+      }
+      \strng{namehash}{2106506ca36ccd78368a360ca0fb052a}
+      \strng{fullhash}{2106506ca36ccd78368a360ca0fb052a}
+      \strng{fullhashraw}{2106506ca36ccd78368a360ca0fb052a}
+      \strng{bibnamehash}{2106506ca36ccd78368a360ca0fb052a}
+      \strng{authorbibnamehash}{2106506ca36ccd78368a360ca0fb052a}
+      \strng{authornamehash}{2106506ca36ccd78368a360ca0fb052a}
+      \strng{authorfullhash}{2106506ca36ccd78368a360ca0fb052a}
+      \strng{authorfullhashraw}{2106506ca36ccd78368a360ca0fb052a}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{series}{Annals of Mathematics Studies}
+      \field{title}{{Braids, Links, and Mapping Class Groups}}
+      \field{volume}{82}
+      \field{year}{1974}
+    \endentry
+    \entry{KasselTuraev2008}{book}{}{}
+      \name{author}{2}{}{%
+        {{hash=a209e9cd4312265a2dcbfabc63a6ad75}{%
+           family={Kassel},
+           familyi={K\bibinitperiod},
+           given={Christian},
+           giveni={C\bibinitperiod}}}%
+        {{hash=5e9111b30322e47b09b57e1936b97b4d}{%
+           family={Turaev},
+           familyi={T\bibinitperiod},
+           given={Vladimir},
+           giveni={V\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{5a21fac007ea085eec6057b0780b4556}
+      \strng{fullhash}{5a21fac007ea085eec6057b0780b4556}
+      \strng{fullhashraw}{5a21fac007ea085eec6057b0780b4556}
+      \strng{bibnamehash}{5a21fac007ea085eec6057b0780b4556}
+      \strng{authorbibnamehash}{5a21fac007ea085eec6057b0780b4556}
+      \strng{authornamehash}{5a21fac007ea085eec6057b0780b4556}
+      \strng{authorfullhash}{5a21fac007ea085eec6057b0780b4556}
+      \strng{authorfullhashraw}{5a21fac007ea085eec6057b0780b4556}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{series}{Graduate Texts in Mathematics}
+      \field{title}{{Braid Groups}}
+      \field{volume}{247}
+      \field{year}{2008}
+    \endentry
+    \entry{Toppan2022Majorana}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=e27f077f8c6ced6e300064ee35e0a1de}{%
+           family={Toppan},
+           familyi={T\bibinitperiod},
+           given={Francesco},
+           giveni={F\bibinitperiod}}}%
+      }
+      \strng{namehash}{e27f077f8c6ced6e300064ee35e0a1de}
+      \strng{fullhash}{e27f077f8c6ced6e300064ee35e0a1de}
+      \strng{fullhashraw}{e27f077f8c6ced6e300064ee35e0a1de}
+      \strng{bibnamehash}{e27f077f8c6ced6e300064ee35e0a1de}
+      \strng{authorbibnamehash}{e27f077f8c6ced6e300064ee35e0a1de}
+      \strng{authornamehash}{e27f077f8c6ced6e300064ee35e0a1de}
+      \strng{authorfullhash}{e27f077f8c6ced6e300064ee35e0a1de}
+      \strng{authorfullhashraw}{e27f077f8c6ced6e300064ee35e0a1de}
+      \field{extraname}{1}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nuclear Physics B}
+      \field{title}{{First quantization of braided Majorana fermions}}
+      \field{volume}{980}
+      \field{year}{2022}
+      \field{pages}{115834}
+      \range{pages}{1}
+    \endentry
+    \entry{Toppan2024Volichenko}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=e27f077f8c6ced6e300064ee35e0a1de}{%
+           family={Toppan},
+           familyi={T\bibinitperiod},
+           given={Francesco},
+           giveni={F\bibinitperiod}}}%
+      }
+      \strng{namehash}{e27f077f8c6ced6e300064ee35e0a1de}
+      \strng{fullhash}{e27f077f8c6ced6e300064ee35e0a1de}
+      \strng{fullhashraw}{e27f077f8c6ced6e300064ee35e0a1de}
+      \strng{bibnamehash}{e27f077f8c6ced6e300064ee35e0a1de}
+      \strng{authorbibnamehash}{e27f077f8c6ced6e300064ee35e0a1de}
+      \strng{authornamehash}{e27f077f8c6ced6e300064ee35e0a1de}
+      \strng{authorfullhash}{e27f077f8c6ced6e300064ee35e0a1de}
+      \strng{authorfullhashraw}{e27f077f8c6ced6e300064ee35e0a1de}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Physics A: Mathematical and Theoretical}
+      \field{title}{{Volichenko-type metasymmetry of braided Majorana qubits}}
+      \field{volume}{57}
+      \field{year}{2024}
+      \field{pages}{435203}
+      \range{pages}{1}
+    \endentry
+    \entry{Kato1995}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=de2df565ad24725681a931fe6bd95efd}{%
+           family={Kato},
+           familyi={K\bibinitperiod},
+           given={Tosio},
+           giveni={T\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Berlin}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{de2df565ad24725681a931fe6bd95efd}
+      \strng{fullhash}{de2df565ad24725681a931fe6bd95efd}
+      \strng{fullhashraw}{de2df565ad24725681a931fe6bd95efd}
+      \strng{bibnamehash}{de2df565ad24725681a931fe6bd95efd}
+      \strng{authorbibnamehash}{de2df565ad24725681a931fe6bd95efd}
+      \strng{authornamehash}{de2df565ad24725681a931fe6bd95efd}
+      \strng{authorfullhash}{de2df565ad24725681a931fe6bd95efd}
+      \strng{authorfullhashraw}{de2df565ad24725681a931fe6bd95efd}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{Reprint of the 1980 Edition}
+      \field{series}{Classics in Mathematics}
+      \field{title}{{Perturbation Theory for Linear Operators}}
+      \field{year}{1995}
+    \endentry
+    \entry{Helstrom1976}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=8d4d46edb0aa19f621df00b8504ed367}{%
+           family={Helstrom},
+           familyi={H\bibinitperiod},
+           given={C.\bibnamedelimi W.},
+           giveni={C\bibinitperiod\bibinitdelim W\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Academic Press}%
+      }
+      \strng{namehash}{8d4d46edb0aa19f621df00b8504ed367}
+      \strng{fullhash}{8d4d46edb0aa19f621df00b8504ed367}
+      \strng{fullhashraw}{8d4d46edb0aa19f621df00b8504ed367}
+      \strng{bibnamehash}{8d4d46edb0aa19f621df00b8504ed367}
+      \strng{authorbibnamehash}{8d4d46edb0aa19f621df00b8504ed367}
+      \strng{authornamehash}{8d4d46edb0aa19f621df00b8504ed367}
+      \strng{authorfullhash}{8d4d46edb0aa19f621df00b8504ed367}
+      \strng{authorfullhashraw}{8d4d46edb0aa19f621df00b8504ed367}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Quantum Detection and Estimation Theory}}
+      \field{year}{1976}
+    \endentry
+    \entry{Acin2001}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=7d47cabb005519ee85640c0cc218de7d}{%
+           family={Acín},
+           familyi={A\bibinitperiod},
+           given={Antonio},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{7d47cabb005519ee85640c0cc218de7d}
+      \strng{fullhash}{7d47cabb005519ee85640c0cc218de7d}
+      \strng{fullhashraw}{7d47cabb005519ee85640c0cc218de7d}
+      \strng{bibnamehash}{7d47cabb005519ee85640c0cc218de7d}
+      \strng{authorbibnamehash}{7d47cabb005519ee85640c0cc218de7d}
+      \strng{authornamehash}{7d47cabb005519ee85640c0cc218de7d}
+      \strng{authorfullhash}{7d47cabb005519ee85640c0cc218de7d}
+      \strng{authorfullhashraw}{7d47cabb005519ee85640c0cc218de7d}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Physical Review Letters}
+      \field{title}{{Statistical distinguishability between unitary operations}}
+      \field{volume}{87}
+      \field{year}{2001}
+      \field{pages}{177901}
+      \range{pages}{1}
+    \endentry
+    \entry{HornJohnson1991}{book}{}{}
+      \name{author}{2}{}{%
+        {{hash=472bb8160d835c69b57bcf72a2e976f2}{%
+           family={Horn},
+           familyi={H\bibinitperiod},
+           given={Roger\bibnamedelima A.},
+           giveni={R\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=dac60894a8d7e4e7a13519d50f5fbf9a}{%
+           family={Johnson},
+           familyi={J\bibinitperiod},
+           given={Charles\bibnamedelima R.},
+           giveni={C\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge University Press}%
+      }
+      \strng{namehash}{eecf59942273a63031b3fcbcfd5fa22f}
+      \strng{fullhash}{eecf59942273a63031b3fcbcfd5fa22f}
+      \strng{fullhashraw}{eecf59942273a63031b3fcbcfd5fa22f}
+      \strng{bibnamehash}{eecf59942273a63031b3fcbcfd5fa22f}
+      \strng{authorbibnamehash}{eecf59942273a63031b3fcbcfd5fa22f}
+      \strng{authornamehash}{eecf59942273a63031b3fcbcfd5fa22f}
+      \strng{authorfullhash}{eecf59942273a63031b3fcbcfd5fa22f}
+      \strng{authorfullhashraw}{eecf59942273a63031b3fcbcfd5fa22f}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Topics in Matrix Analysis}}
+      \field{year}{1991}
+      \verb{doi}
+      \verb 10.1017/CBO9780511840371
+      \endverb
+    \endentry
+    \entry{Chiribella2013}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=24759f9e3601dea6e023cdc01b9e03d7}{%
+           family={Chiribella},
+           familyi={C\bibinitperiod},
+           given={Giulio},
+           giveni={G\bibinitperiod}}}%
+        {{hash=44ba1836403561b54a70d7dc3d76f6aa}{%
+           family={D'Ariano},
+           familyi={D\bibinitperiod},
+           given={Giacomo\bibnamedelima Mauro},
+           giveni={G\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=512584f8b4f07f08f3cd5dd9b28f50d6}{%
+           family={Perinotti},
+           familyi={P\bibinitperiod},
+           given={Paolo},
+           giveni={P\bibinitperiod}}}%
+        {{hash=201e2895c479d43842167df9b29723c3}{%
+           family={Valiron},
+           familyi={V\bibinitperiod},
+           given={Benoit},
+           giveni={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{a872c793568d6d65b9714414965c4ba0}
+      \strng{fullhash}{4f834d9bbfe5ab5c728bd153126e5d1f}
+      \strng{fullhashraw}{4f834d9bbfe5ab5c728bd153126e5d1f}
+      \strng{bibnamehash}{4f834d9bbfe5ab5c728bd153126e5d1f}
+      \strng{authorbibnamehash}{4f834d9bbfe5ab5c728bd153126e5d1f}
+      \strng{authornamehash}{a872c793568d6d65b9714414965c4ba0}
+      \strng{authorfullhash}{4f834d9bbfe5ab5c728bd153126e5d1f}
+      \strng{authorfullhashraw}{4f834d9bbfe5ab5c728bd153126e5d1f}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Physical Review A}
+      \field{title}{{Quantum computations without definite causal structure}}
+      \field{volume}{88}
+      \field{year}{2013}
+      \field{pages}{022318}
+      \range{pages}{1}
+    \endentry
+    \entry{Goswami2018}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=fb057dc47b4408966a370c1ed55e7aee}{%
+           family={Goswami},
+           familyi={G\bibinitperiod},
+           given={Kaumudibikash},
+           giveni={K\bibinitperiod}}}%
+      }
+      \strng{namehash}{7f10aaea319c0695bbd0b94ed6f0e1c8}
+      \strng{fullhash}{7f10aaea319c0695bbd0b94ed6f0e1c8}
+      \strng{fullhashraw}{7f10aaea319c0695bbd0b94ed6f0e1c8}
+      \strng{bibnamehash}{7f10aaea319c0695bbd0b94ed6f0e1c8}
+      \strng{authorbibnamehash}{7f10aaea319c0695bbd0b94ed6f0e1c8}
+      \strng{authornamehash}{7f10aaea319c0695bbd0b94ed6f0e1c8}
+      \strng{authorfullhash}{7f10aaea319c0695bbd0b94ed6f0e1c8}
+      \strng{authorfullhashraw}{7f10aaea319c0695bbd0b94ed6f0e1c8}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Phys. Rev. Letters}
+      \field{title}{{Indefinite Causal Order in a Quantum Switch}}
+      \field{volume}{121}
+      \field{year}{2018}
+      \field{pages}{090503}
+      \range{pages}{1}
+    \endentry
+    \entry{Oreshkov2012}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=4a683af00826d5efa12042565cbf1171}{%
+           family={Oreshkov},
+           familyi={O\bibinitperiod},
+           given={Ognyan},
+           giveni={O\bibinitperiod}}}%
+        {{hash=649f5f30ac175381104b9c6301e7adac}{%
+           family={Costa},
+           familyi={C\bibinitperiod},
+           given={Fabio},
+           giveni={F\bibinitperiod}}}%
+        {{hash=8951eef69de2886d310c794985112294}{%
+           family={Brukner},
+           familyi={B\bibinitperiod},
+           given={Časlav},
+           giveni={Č\bibinitperiod}}}%
+      }
+      \strng{namehash}{57a5cce20044ecbbb7207b1062299270}
+      \strng{fullhash}{af0807c2b15b9cf62625a04b126a6976}
+      \strng{fullhashraw}{af0807c2b15b9cf62625a04b126a6976}
+      \strng{bibnamehash}{af0807c2b15b9cf62625a04b126a6976}
+      \strng{authorbibnamehash}{af0807c2b15b9cf62625a04b126a6976}
+      \strng{authornamehash}{57a5cce20044ecbbb7207b1062299270}
+      \strng{authorfullhash}{af0807c2b15b9cf62625a04b126a6976}
+      \strng{authorfullhashraw}{af0807c2b15b9cf62625a04b126a6976}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature Comm.}
+      \field{title}{{Quantum correlations with no causal order}}
+      \field{volume}{3}
+      \field{year}{2012}
+      \field{pages}{1092}
+      \range{pages}{1}
+    \endentry
+    \entry{Araujo2015}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=27b3b4344b88a7bc1ec594560b5f4e36}{%
+           family={Araújo},
+           familyi={A\bibinitperiod},
+           given={Mateus},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{3910a75d5c1edce86586b1398401d9d3}
+      \strng{fullhash}{3910a75d5c1edce86586b1398401d9d3}
+      \strng{fullhashraw}{3910a75d5c1edce86586b1398401d9d3}
+      \strng{bibnamehash}{3910a75d5c1edce86586b1398401d9d3}
+      \strng{authorbibnamehash}{3910a75d5c1edce86586b1398401d9d3}
+      \strng{authornamehash}{3910a75d5c1edce86586b1398401d9d3}
+      \strng{authorfullhash}{3910a75d5c1edce86586b1398401d9d3}
+      \strng{authorfullhashraw}{3910a75d5c1edce86586b1398401d9d3}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{New Journal of Physics}
+      \field{title}{{Witnessing causal nonseparability}}
+      \field{volume}{17}
+      \field{year}{2015}
+      \field{pages}{102001}
+      \range{pages}{1}
+    \endentry
+    \entry{Branciard2016}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=625f31dcf4de29ba08977bcd9ce6ad5c}{%
+           family={Branciard},
+           familyi={B\bibinitperiod},
+           given={Cyril},
+           giveni={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{625f31dcf4de29ba08977bcd9ce6ad5c}
+      \strng{fullhash}{625f31dcf4de29ba08977bcd9ce6ad5c}
+      \strng{fullhashraw}{625f31dcf4de29ba08977bcd9ce6ad5c}
+      \strng{bibnamehash}{625f31dcf4de29ba08977bcd9ce6ad5c}
+      \strng{authorbibnamehash}{625f31dcf4de29ba08977bcd9ce6ad5c}
+      \strng{authornamehash}{625f31dcf4de29ba08977bcd9ce6ad5c}
+      \strng{authorfullhash}{625f31dcf4de29ba08977bcd9ce6ad5c}
+      \strng{authorfullhashraw}{625f31dcf4de29ba08977bcd9ce6ad5c}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Scientific Reports}
+      \field{title}{{Witnesses of causal nonseparability: an introduction and a few case studies}}
+      \field{volume}{6}
+      \field{year}{2016}
+      \field{pages}{26018}
+      \range{pages}{1}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

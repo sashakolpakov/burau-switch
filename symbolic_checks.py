@@ -31,6 +31,8 @@ def run_symbolic_checks() -> dict[str, str]:
     order_twelve = beta_one * beta_two
     order_twenty_one = beta_two * beta_one
     relative_order = sp.simplify(order_twelve.inv() * order_twenty_one)
+    expected_relative = sp.Matrix([[1 - s**2, -s**-1], [s**-1, -s**-2]])
+    assert sp.simplify(relative_order - expected_relative) == zero
     assert sp.simplify(sp.det(relative_order) - 1) == 0
     assert sp.simplify(
         sp.trace(relative_order) - (1 - s**2 - s**-2)
@@ -40,6 +42,7 @@ def run_symbolic_checks() -> dict[str, str]:
         "beta_i_star_J_beta_i": "J for i=1,2",
         "braid_relation": "beta_1 beta_2 beta_1 = beta_2 beta_1 beta_2",
         "order_difference": str(order_difference),
+        "relative_order_matrix": str(relative_order),
         "det_relative_order": "1",
         "trace_relative_order": str(sp.factor(sp.trace(relative_order))),
     }
