@@ -37,10 +37,16 @@ by the sources. The manuscript builds first because the letters import its
 equation, theorem, and section labels. Rebuilt PDFs appear in `source/`;
 `upload/` preserves the checked submission snapshot.
 
-The supplementary archive contains the same code, pinned requirements,
-results, and figure as the repository reproducer at integration. The packaged
-README omits the separate follow-on research programs. Run the code as
-described in the [repository README](../../README.md).
+The manuscript's `source/pics_burau/` contains the single stored figure.
+The repository's root `pics_burau` link points to that directory, so running
+the reproducer updates the figure used by the manuscript.
+
+The supplementary archive contains the code, pinned requirements, and
+results. Running it generates `pics_burau/witness_gap_summary.png`; the
+generated image is omitted from that archive because the manuscript source
+archive already includes it. The packaged README omits the separate
+follow-on research programs. Run the code as described in the
+[repository README](../../README.md).
 
 Verify the stored package files with:
 

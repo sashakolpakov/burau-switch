@@ -14,7 +14,7 @@ from burau_switch import run_verification
 from symbolic_checks import run_symbolic_checks
 
 
-FIGURE_PATH = Path("figures/witness_gap_summary.png")
+FIGURE_PATH = Path("pics_burau/witness_gap_summary.png")
 RESULTS_PATH = Path("results/verification.json")
 
 

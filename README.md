@@ -39,8 +39,12 @@ Using Python 3.11 or newer, run everything from a clean environment with:
 
 The single reproduction command writes:
 
-- figures/witness_gap_summary.png
+- pics_burau/witness_gap_summary.png
 - results/verification.json
+
+The root `pics_burau` link points to the manuscript's figure directory in
+`submissions/PHYSSCR-157170/source/`. The reproducer and manuscript share
+one stored image.
 
 burau_switch.py contains the reusable numerical implementation, while
 symbolic_checks.py verifies the defining algebraic identities exactly.

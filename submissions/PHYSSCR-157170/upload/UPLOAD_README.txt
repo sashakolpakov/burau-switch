@@ -8,6 +8,9 @@ manuscript_source.zip       Editable manuscript source, bibliography, compiled
                             bibliography, and figure. Main file: main_burau_1.tex.
 supplementary_code.zip      Accompanying reproducibility code and results.
 
+The manuscript source ZIP contains the figure in pics_burau/. The code ZIP
+generates that same path when run and does not include a duplicate image.
+
 Use the journal portal's corresponding manuscript, response, cover-letter,
 source, and supplementary-material categories. The outer submission ZIP is
 an organized download bundle; its component files are listed above.

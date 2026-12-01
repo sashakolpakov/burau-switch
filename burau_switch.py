@@ -301,7 +301,7 @@ def run_verification(
     boundary_margin: float = 1e-4,
     save_figure: bool = True,
     show_figure: bool = True,
-    figure_path: str | Path = "figures/witness_gap_summary.png",
+    figure_path: str | Path = "pics_burau/witness_gap_summary.png",
 ) -> dict[str, float | int]:
     """Verify the algebraic construction, its Euler gates, and its witness."""
     if grid_points < 4 or not 0.0 < boundary_margin < INNER_LEFT:
